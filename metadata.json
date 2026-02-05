@@ -1,0 +1,7 @@
+{
+  "name": "ArchAI - Premium Brand Content Architect",
+  "description": "An AI-powered platform for automated, brand-coherent Instagram content generation with a focus on architectural premium styles and multi-language support (LTR/RTL).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
